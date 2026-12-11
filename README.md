@@ -37,10 +37,9 @@ functions. The independence scenario uses the product of the chromosomal
 and non-chromosomal prevalences. The maximum-overlap scenario uses the
 smaller of the two prevalences.
 
-## Citation and licence
+## Citation
 
-Cite the archived software release when reproducing the manuscript results.
-DOI: 10.5281/zenodo.25106974
+The code accompanying this manuscript is archived on Zenodo.
+Please cite version v1.0.0: DOI: 10.5281/zenodo.25106974
 
-See `LICENSE` for the terms of reuse. The model was adapted from the
-Decision Analysis in R for Technologies in Health (DARTH) framework.
+The model was adapted from the Decision Analysis in R for Technologies in Health (DARTH) framework.

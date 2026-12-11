@@ -40,7 +40,7 @@ smaller of the two prevalences.
 ## Citation and licence
 
 Cite the archived software release when reproducing the manuscript results.
-[Add the Zenodo release DOI once it is available.]
+DOI: 10.5281/zenodo.25106974
 
 See `LICENSE` for the terms of reuse. The model was adapted from the
 Decision Analysis in R for Technologies in Health (DARTH) framework.
